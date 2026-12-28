@@ -9,7 +9,7 @@ infrastructure: caches, build pipelines, and the glue that keeps them honest.
 
 - **[AIT](https://github.com/xavier34s/ai-token)** — one unit of account for
   every AI model: a price index, a signed local ledger and an
-  OpenAI-compatible gateway. Experimental; not a cryptocurrency.
+  OpenAI-compatible gateway.
 
 ## Selected work
 
